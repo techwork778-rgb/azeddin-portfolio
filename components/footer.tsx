@@ -33,8 +33,8 @@ export function Footer() {
             >
               azeddin@deenpropertiesuae.com
             </a>
-             <a href="tel:+971521385374" className="w-full">
-            <p className="text-xs sm:text-sm text-[oklch(0.48_0_0)] font-light">+971 52 138 5374</p>
+             <a href="tel:+971526935134" className="w-full">
+            <p className="text-xs sm:text-sm text-[oklch(0.48_0_0)] font-light">+971 52 693 5134</p>
             </a>
           </div>
         </div>
