@@ -66,7 +66,7 @@ export function HeroSection() {
                 <Instagram className="w-5 h-5 sm:w-6 sm:h-6 group-hover:scale-110 transition-transform" />
               </Link>
               <Link
-                href="https://wa.me/971521385374"
+                href="https://wa.me/971526935134"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-primary/30 flex items-center justify-center hover:bg-primary hover:border-primary hover:text-background transition-all duration-300 group"
@@ -93,7 +93,7 @@ export function HeroSection() {
                 Call Now
               </button>
               <Link
-                href="https://wa.me/971521385374"
+                href="https://wa.me/971526935134"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full border-2 border-primary text-primary px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold hover:bg-primary/10 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20 active:scale-95 flex items-center justify-center gap-2 text-sm sm:text-base"
